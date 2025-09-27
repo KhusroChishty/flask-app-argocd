@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: flask-config
+data:
+  MY_NEW_ENV: "my-dev-value"
+  REDIS_HOST: "redis"
+  REDIS_PORT: "6379"
+  APP_MESSAGE: "Hello from Flask!"

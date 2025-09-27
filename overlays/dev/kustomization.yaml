@@ -1,0 +1,12 @@
+resources:
+  - ../../base
+namePrefix: dev-
+commonLabels:
+  env: dev
+patches:
+  - path: deployment-env-patch.yaml
+    target:
+      kind: Deployment
+      name: dev-flask-app
+      # optionally specify namespace here if needed
+      

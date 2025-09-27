@@ -1,0 +1,14 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: flask-app
+  namespace: default  # optional if your kustomization already sets namespace
+spec:
+  replicas: 2
+  template:
+    spec:
+      containers:
+      - name: flask-container
+        env:
+        - name: MY_NEW_ENV
+          value: "my-dev-value"
